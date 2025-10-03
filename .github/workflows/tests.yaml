@@ -3,7 +3,7 @@ on: [push]
 jobs:
   tests:
     name: ${{ matrix.python-version }}
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
     services:
       redis:
         image: redis
